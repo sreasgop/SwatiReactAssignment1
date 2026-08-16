@@ -1,0 +1,30 @@
+.portfolio-footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 10% 20px 10%;
+}
+ 
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #444;
+  padding-bottom: 20px;
+}
+ 
+.footer-logo { font-size: 1.5rem; font-weight: bold; }
+ 
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+.footer-links a:hover { color: #fff; }
+ 
+.footer-copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #888;
+}
